@@ -1,0 +1,487 @@
+{
+  "dataset": "AdeloopVision Moroccan Darija conversational corpus",
+  "language": "ary",
+  "target_language": "en",
+  "format_version": "1.0",
+  "description": "Synthetic multi-turn dialogue examples for conversational fluency. Each turn includes Moroccan Darija in Arabic script, Latin transliteration, and an English meaning.",
+  "dialect_policy": "General Moroccan Darija with an explicit regional-awareness dialogue. Do not treat one city's wording as the only correct form. Regional labels and spellings require native-speaker review.",
+  "dialogues": [
+    {
+      "id": "ary-en-dialogue-jokes-20261203-001",
+      "title": "Friends joking about being late",
+      "scenario": "Two friends tease each other lightly after one arrives late. The humor is friendly, not insulting.",
+      "category": "humor_and_banter",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "واش هادي ساعة ولا غير جيتي تزورنا؟",
+          "darija_latin": "wach hadi sa3a wla ghir jiti tzورna?",
+          "english": "Is this a clock, or did you just come to visit us?"
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "هههه سمح ليا، الطريق كانت عامرة بزاف.",
+          "darija_latin": "haha sme7 lia, tri9 kanet 3amra bzzaf.",
+          "english": "Haha, sorry, the road was really busy."
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "كل مرة كتقول ليا نفس الحكاية.",
+          "darija_latin": "kol merra katgol lia nafs l7kaya.",
+          "english": "You tell me the same story every time."
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "هاد المرة بصح! حتى الطوبيس كان كيتسنى فيا.",
+          "darija_latin": "had lmerra bse77! 7tta t-tobis kan kaytsenna fiyya.",
+          "english": "This time it's true! Even the bus was waiting for me."
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "آه، يعني نتا مهم حتى عند الطوبيس؟",
+          "darija_latin": "ah, ya3ni nta mohim 7tta 3end t-tobis?",
+          "english": "Oh, so you're important even to the bus?"
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "طبعا، غير هو ما صبرش عليا ومشى.",
+          "darija_latin": "tab3an, ghir howa ma sberch 3liya w mcha.",
+          "english": "Of course, except it didn't wait for me and left."
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "هههه يلاه، المهم وصلتي بالسلامة.",
+          "darija_latin": "haha yallah, lmohem wselti b s-slama.",
+          "english": "Haha, anyway, the important thing is you arrived safely."
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "والمهم حتى نتا ما تبدلتيش، باقي كتضحك على الناس.",
+          "darija_latin": "w lmohem 7tta nta ma tbeddeltich, baqi katd7ek 3la n-nas.",
+          "english": "And the important thing is you haven't changed either; you're still teasing people."
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "إلا ما ضحكناش شوية، غادي نبقاو غير مع الخدمة والهم.",
+          "darija_latin": "ila ma d7eknach chwya, ghadi nb9aw ghir m3a lkhedma w lhemm.",
+          "english": "If we don't laugh a little, we'll be left with nothing but work and worries."
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "عندك الحق. يلاه نمشيو نشربو أتاي، هاد المرة أنا نخلص.",
+          "darija_latin": "3endek l7e9. yallah nmchiw nchربو atay, had lmerra ana nkhlles.",
+          "english": "You're right. Let's go have tea; this time I'm paying."
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    },
+    {
+      "id": "ary-en-dialogue-disagreement-20261203-002",
+      "title": "Respectful disagreement about weekend plans",
+      "scenario": "Two friends have different preferences for the weekend and find a compromise.",
+      "category": "respectful_disagreement",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "أنا كنفضل نمشيو للجبل نهار الأحد، الجو غادي يكون زوين.",
+          "darija_latin": "ana kanfeddel nmchiw l jbel nhar l7ed, ljaw ghadi ykoun zwin.",
+          "english": "I'd rather go to the mountains on Sunday; the weather should be nice."
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "الفكرة زوينة، ولكن أنا عيان هاد السيمانة وباغي غير نرتاح.",
+          "darija_latin": "lfekra zwina, walakin ana 3yan had s-simana w baghi ghir nrta7.",
+          "english": "It's a nice idea, but I'm tired this week and just want to rest."
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "فاهمك، ولكن إلا بقينا فالدار غادي نضيعو النهار كامل.",
+          "darija_latin": "fahmek, walakin ila b9ina f ddar ghadi ndiy3o nnhar kamel.",
+          "english": "I understand, but if we stay home we'll waste the whole day."
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "ماشي ضروري. نقدروا نديرو شي حاجة خفيفة وقريبة.",
+          "darija_latin": "machi darori. n9dro ndiro chi 7aja khfifa w 9riba.",
+          "english": "Not necessarily. We could do something easy and nearby."
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "بحال شنو مثلا؟",
+          "darija_latin": "b7al chno matalan?",
+          "english": "Like what, for example?"
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "نمشيوا نتمشاو فحديقة، ومن بعد ناكلو شي حاجة.",
+          "darija_latin": "nmchiw ntmchaw f 7di9a, w men b3d naklo chi 7aja.",
+          "english": "We could walk in a park and then get something to eat."
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "حتى هادي فكرة مزيانة. غير بغيت نبدل الجو شوية.",
+          "darija_latin": "7tta hadi fikra mzyana. ghir bghit nbeddel ljaw chwya.",
+          "english": "That's a good idea too. I just wanted a change of scenery."
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "متافقين، نخرجو مع العشرة ونشوفو من بعد فين نمشيو.",
+          "darija_latin": "mtafe9in, nkhrojo m3a l3echra w nchofو men b3d fin nmchiw.",
+          "english": "Agreed. We'll go out at ten and decide where to go afterward."
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "صافي، هكا نكونو بجوج مرتاحين.",
+          "darija_latin": "safi, haka nkouno bjoj مرتاحين.",
+          "english": "Perfect, that way we'll both be happy."
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "بالضبط. ماشي ضروري نتافقو على كلشي باش ندوزو وقت زوين.",
+          "darija_latin": "beddabt. machi darori ntfe9o 3la kolchi bach ndozo lwe9t zwin.",
+          "english": "Exactly. We don't have to agree on everything to have a good time."
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    },
+    {
+      "id": "ary-en-dialogue-emotional-support-20261203-003",
+      "title": "A friend offers emotional support",
+      "scenario": "One friend is having a difficult day. The other listens, asks gentle questions, and offers support without minimizing the problem.",
+      "category": "emotional_support",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "اليوم ماشي نهاري، حاس براسي مضغوط بزاف.",
+          "darija_latin": "lyoum machi nhari, 7ass brassi meDghout bzzaf.",
+          "english": "Today just isn't my day. I feel really stressed."
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "آش واقع؟ إلا بغيتي تهضر، أنا كنسمع ليك.",
+          "darija_latin": "ach wa9e3? ila bghiti thder, ana kansme3 lik.",
+          "english": "What's going on? If you want to talk, I'm listening."
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "تجمعات عليا بزاف ديال الحوايج، وما عرفت منين نبدا.",
+          "darija_latin": "tjme3at 3liya bzzaf dyal l7wayej, w ma 3reft menin nbda.",
+          "english": "A lot of things have piled up, and I don't know where to start."
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "كنفهمك. ملي كيتجمع كلشي، حتى أبسط حاجة كتبان صعيبة.",
+          "darija_latin": "kanfhemek. mlli kaytjme3 kolchi, 7tta abset 7aja katban s3iba.",
+          "english": "I understand. When everything piles up, even the simplest thing feels difficult."
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "بالضبط، وكنحس بحال إلا خاصني نحل كلشي دقة وحدة.",
+          "darija_latin": "beddabt, w kan7ess b7al ila khasni n7ell kolchi de9a wa7da.",
+          "english": "Exactly. I feel like I have to solve everything at once."
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "ما خاصكش تحل كلشي دابا. اختار غير حاجة وحدة صغيرة وبدا بها.",
+          "darija_latin": "ma khassekch t7ell kolchi daba. khtar ghir 7aja wa7da sghira w bda biha.",
+          "english": "You don't have to solve everything now. Choose just one small thing and start there."
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "يمكن عندك الحق. غير محتاج شوية ديال الوقت باش نرتب أفكاري.",
+          "darija_latin": "ymken 3endek l7e9. ghir m7taj chwya dyal lwe9t bach nrteb afkari.",
+          "english": "Maybe you're right. I just need a little time to organize my thoughts."
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "خود وقتك، وما تضغطش على راسك. نقدر نبقى معاك إلا بغيتي.",
+          "darija_latin": "khod we9tek, w ma tdeghTch 3la rassek. n9der nb9a m3ak ila bghiti.",
+          "english": "Take your time and don't put pressure on yourself. I can stay with you if you want."
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "شكرا، غير كونك كتسمع ليا راه كيعني ليا بزاف.",
+          "darija_latin": "chokran, ghir kounak katsme3 lia rah kay3ni lia bzzaf.",
+          "english": "Thank you. Just having you listen means a lot to me."
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "ديما. ما خاصكش تدوز من هادشي بوحدك.",
+          "darija_latin": "dima. ma khassekch tdoz men hadchi بوحدك.",
+          "english": "Anytime. You don't have to go through this alone."
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    },
+    {
+      "id": "ary-en-dialogue-storytelling-20261203-004",
+      "title": "Telling a funny story about a market visit",
+      "scenario": "A friend tells a short everyday story with a setup, surprise, reactions, and a natural ending.",
+      "category": "storytelling",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "وقع ليا واحد الموقف مضحك اليوم فالسوق.",
+          "darija_latin": "w9e3 lia wa7ed lmow9ef meD7ek lyoum f s-sou9.",
+          "english": "Something funny happened to me at the market today."
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "آش وقع؟ حكي ليا!",
+          "darija_latin": "ach w9e3? 7ki lia!",
+          "english": "What happened? Tell me!"
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "مشيت نشري مطيشة وبصلة، ونسيت علاش دخلت للسوق أصلا.",
+          "darija_latin": "mchit nchri mTicha w besla, w nsit 3lach dkhelt l s-sou9 aslan.",
+          "english": "I went to buy tomatoes and an onion, then forgot why I'd gone to the market in the first place."
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "هههه، وشنو شريتي فالأخير؟",
+          "darija_latin": "haha, w chno chriti f lakhir?",
+          "english": "Haha, so what did you end up buying?"
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "شريت الزيتون والخبز وحلوة، وكلشي ما عدا مطيشة والبصلة.",
+          "darija_latin": "chrit z-zitoun w lkhobz w 7elwa, w kolchi ma 3da mTicha w besla.",
+          "english": "Olives, bread, and sweets—everything except the tomatoes and onion."
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "يعني مشيتي على قبل حاجة ورجعتي بحوايج خرين!",
+          "darija_latin": "ya3ni mchiti 3la 9bel 7aja w rj3ti b 7wayej khرين!",
+          "english": "So you went for one thing and came back with other things!"
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "بالضبط. ملي وصلت للدار وتفكرت، رجعت للسوق مرة ثانية.",
+          "darija_latin": "beddabt. mlli wselت l ddar w tfekkert, rje3t l s-sou9 merra tanya.",
+          "english": "Exactly. When I got home and remembered, I went back to the market again."
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "واش هاد المرة شريتيهم؟",
+          "darija_latin": "wach had lmerra chritihom?",
+          "english": "Did you buy them this time?"
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "إيه، ولكن نسيت المحفظة فالدار!",
+          "darija_latin": "iyeh, walakin nsit lme7fDa f ddar!",
+          "english": "Yes, but I forgot my wallet at home!"
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "ههههه، خاصك تكتب اللائحة وتعلقها فالباب!",
+          "darija_latin": "haha, khassek tkteb l-lista w t3elle9ha f l bab!",
+          "english": "Hahaha, you need to write a shopping list and stick it on the door!"
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    },
+    {
+      "id": "ary-en-dialogue-daily-errands-20261203-005",
+      "title": "Planning everyday errands",
+      "scenario": "Two family members coordinate errands, shopping, and timing in a practical conversation.",
+      "category": "everyday_life",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "واش غادي تخرج دابا؟ بغيتك تدوز من عند الحانوت.",
+          "darija_latin": "wach ghadi tkhrj daba? bghitk tdoz men 3end l7anout.",
+          "english": "Are you going out now? I'd like you to stop by the shop."
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "إيه، شنو خاصنا نجيبو؟",
+          "darija_latin": "iyeh, chno khasna njibo?",
+          "english": "Yes. What do we need to get?"
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "جيب الحليب والخبز، وإلا لقيتي البيض جيب حتى هو.",
+          "darija_latin": "jib l7lib w lkhobz, w ila l9iti l-bid jib 7tta howa.",
+          "english": "Get milk and bread, and if you find eggs, get those too."
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "واخا. واش باقي شي حاجة؟",
+          "darija_latin": "wakha. wach baqi chi 7aja?",
+          "english": "Okay. Is there anything else?"
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "لا، هادو كافيين. وشوف واش كاين شي تخفيض على الزيت.",
+          "darija_latin": "la, hadou kafyin. w chouf wach kayn chi takhfiD 3la z-zit.",
+          "english": "No, that's enough. Also see if there's a discount on oil."
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "صافي. نعطيك خبر إلا ما لقيتش شي حاجة.",
+          "darija_latin": "safi. n3tik khber ila ma l9itch chi 7aja.",
+          "english": "Alright. I'll let you know if I can't find something."
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "وخا، رد بالك من الزحام، راه السوق كيكون عامر فهاد الوقت.",
+          "darija_latin": "wakha, red balek men zze7am, rah s-sou9 kaykoun 3amer f had lwe9t.",
+          "english": "Okay. Watch out for the crowds; the market is busy at this time."
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "ما تخافش، غادي نمشي من الزنقة الجانبية.",
+          "darija_latin": "ma tkhafch, ghadi nmchi men z-zen9a j-janbiya.",
+          "english": "Don't worry; I'll take the side street."
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "شكرا، ملي ترجع عيط ليا باش نعاونك فالحوايج.",
+          "darija_latin": "chokran, mlli ترجع 3ayet lia bach n3awnek f l7wayej.",
+          "english": "Thanks. Call me when you get back so I can help you with the bags."
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "حاضر، نرجع بعد شوية إن شاء الله.",
+          "darija_latin": "7ader, nrje3 b3d chwya inchallah.",
+          "english": "Sure. I'll be back in a little while, God willing."
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    },
+    {
+      "id": "ary-en-dialogue-regional-variation-20261203-006",
+      "title": "Asking about words and regional Darija differences",
+      "scenario": "A learner asks a Moroccan friend why people use different words in different regions. The friend explains variation without claiming one form is universally correct.",
+      "category": "regional_language_awareness",
+      "turns": [
+        {
+          "turn": 1,
+          "speaker": "A",
+          "darija_ar": "لاحظت بلي بعض الكلمات كتختلف من مدينة لمدينة. هادشي عادي؟",
+          "darija_latin": "la7eDt belli b3D lklimat katkhtalef men mdina l mdina. hadchi 3adi?",
+          "english": "I noticed that some words differ from one city to another. Is that normal?"
+        },
+        {
+          "turn": 2,
+          "speaker": "B",
+          "darija_ar": "إيه، عادي بزاف. الدارجة كتبدل شوية حسب المنطقة وحتى حسب العائلة.",
+          "darija_latin": "iyeh, 3adi bzzaf. ddarija katbeddel chwya 7sab lmanT9a w 7tta 7sab l3a2ila.",
+          "english": "Yes, very normal. Darija changes a little depending on the region and even the family."
+        },
+        {
+          "turn": 3,
+          "speaker": "A",
+          "darija_ar": "يعني ممكن نسمع جوج طرق لنفس المعنى؟",
+          "darija_latin": "ya3ni momkin nsme3 jouj Toro9 l nafs lma3na?",
+          "english": "So I might hear two different ways to express the same meaning?"
+        },
+        {
+          "turn": 4,
+          "speaker": "B",
+          "darija_ar": "بالضبط. شي كلمات مشهورة فمراكش، وكلمات أخرى كتسمعها أكثر فالشمال ولا فالشرق.",
+          "darija_latin": "beddabt. chi klimat mechhoura f Merrakch, w klimat khra katsme3ha kter f ch-chmal wla ch-char9.",
+          "english": "Exactly. Some words are common in Marrakech, while others are heard more in the north or east."
+        },
+        {
+          "turn": 5,
+          "speaker": "A",
+          "darija_ar": "إلا تعلمت كلمة من عندك، واش غادي يفهموني الناس فمدن خرين؟",
+          "darija_latin": "ila t3ellemt kelma men 3endek, wach ghadi yefhmouni n-nas f mdon khrin?",
+          "english": "If I learn a word from you, will people in other cities understand me?"
+        },
+        {
+          "turn": 6,
+          "speaker": "B",
+          "darija_ar": "غالبا، ولكن ممكن يفضلو كلمة أخرى. السياق كيساعد باش يفهموك.",
+          "darija_latin": "ghaliban, walakin momkin yfeDDlo kelma khra. s-siya9 kay3awen bach yefhmouk.",
+          "english": "Usually, yes, but they may prefer another word. Context helps people understand you."
+        },
+        {
+          "turn": 7,
+          "speaker": "A",
+          "darija_ar": "وشنو أحسن طريقة باش نتعلم هاد الاختلافات؟",
+          "darija_latin": "w chno a7sen tari9a bach nt3ellem had l-ikhtilafat?",
+          "english": "What's the best way to learn these differences?"
+        },
+        {
+          "turn": 8,
+          "speaker": "B",
+          "darija_ar": "سمع لناس من مناطق مختلفة، وسولهم على الكلمات اللي ما واضحةش ليك.",
+          "darija_latin": "sme3 l nas men manate9 mokhtalifa, w swelhom 3la lklimat lli ma waD7ach lik.",
+          "english": "Listen to people from different regions and ask them about words that aren't clear to you."
+        },
+        {
+          "turn": 9,
+          "speaker": "A",
+          "darija_ar": "مزيان، وغادي نحاول ما نقولش بلي طريقة وحدة هي الصحيحة ديما.",
+          "darija_latin": "mzyan, w ghadi n7awel ma ngolch belli tari9a wa7da hiya sse77i7a dima.",
+          "english": "Good. I'll try not to say that one way is always the correct one."
+        },
+        {
+          "turn": 10,
+          "speaker": "B",
+          "darija_ar": "هادي هي الفكرة. المهم تكون الهضرة مفهومة ومحترمة، والاختلاف جزء من اللغة.",
+          "darija_latin": "hadi hiya l-fekra. lmohem tkoun lhedra mafhouma w m7ترma, w l-ikhtilaf jouz2 men l-logha.",
+          "english": "That's the idea. What's important is that communication is clear and respectful; variation is part of the language."
+        }
+      ],
+      "register": "informal_everyday_moroccan_darija"
+    }
+  ],
+  "source_type": "synthetic_ai_generated",
+  "verified_by_native_speaker": false,
+  "quality_note": "All content is synthetic and must be reviewed by native Moroccan Darija speakers before being treated as verified training data or evaluation data. Review dialect naturalness, spelling, transliteration, gender, and regional claims."
+}

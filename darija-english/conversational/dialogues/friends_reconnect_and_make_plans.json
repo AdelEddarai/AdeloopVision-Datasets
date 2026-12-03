@@ -1,0 +1,225 @@
+{
+  "dataset": "AdeloopVision Moroccan Darija conversational corpus",
+  "language": "ary",
+  "target_language": "en",
+  "id": "ary-en-dialogue-friends-reconnect-20261203-001",
+  "title": "Two friends reconnect, make plans, and talk about language learning",
+  "scenario": "Two Moroccan friends, Yassine and Sara, reconnect after being busy. They ask about family, arrange to meet for coffee near Jemaa el-Fna in Marrakech, discuss language learning, joke naturally, and say goodbye.",
+  "register": "informal_everyday_moroccan_darija",
+  "dialect_note": "General urban Moroccan Darija. Expressions and pronunciation vary by region and speaker.",
+  "turns": [
+    {
+      "turn": 1,
+      "speaker": "A",
+      "darija_ar": "سلام آ سارة! كيدايرة؟ توحشتك، شحال هادي ما هضرنا.",
+      "darija_latin": "s-slam a Sara! kidayra? twa7chtek, ch7al hadi ma hdarna.",
+      "english": "Hey Sara! How are you? I missed you; it's been a while since we talked."
+    },
+    {
+      "turn": 2,
+      "speaker": "B",
+      "darija_ar": "وعليكم السلام آ ياسين! حتى أنا توحشتك. لاباس الحمد لله، ونتا كيداير؟",
+      "darija_latin": "w 3likom s-slam a Yassine! 7tta ana twa7chtek. labas l7amdullah, w nta kidayr?",
+      "english": "Wa alaykum salam, Yassine! I missed you too. I'm fine, thank God. How are you?"
+    },
+    {
+      "turn": 3,
+      "speaker": "A",
+      "darija_ar": "الحمد لله، كلشي بخير. غير الخدمة واخدة ليا الوقت هاد الأيام.",
+      "darija_latin": "l7amdullah, kolchi bikhir. ghir lkhedma akhda lia lwe9t had lyam.",
+      "english": "Thank God, everything is good. Work has just been taking up all my time lately."
+    },
+    {
+      "turn": 4,
+      "speaker": "B",
+      "darija_ar": "عارفة، حتى أنا كان عندي ضغط شوية. ولكن دابا الأمور بدات كتهدا.",
+      "darija_latin": "3arfa, 7tta ana kan 3endi deghT chwya. walakin daba l-omor bdat kathda.",
+      "english": "I know; I've been under a bit of pressure too. But things are starting to calm down now."
+    },
+    {
+      "turn": 5,
+      "speaker": "A",
+      "darija_ar": "مزيان! وشنو خبار الدار؟ الوالدين بخير؟",
+      "darija_latin": "mzyan! w chno khbar ddar? lwalidin bikhir?",
+      "english": "That's good! How's everyone at home? Are your parents well?"
+    },
+    {
+      "turn": 6,
+      "speaker": "B",
+      "darija_ar": "إيه الحمد لله، بخير وعلى خير. كيسولو عليك، خاصك تجي تشوفهم شي نهار.",
+      "darija_latin": "iyeh l7amdullah, bikhir w 3la khir. kyswلو 3lik, khassek tji tchofhom chi nhar.",
+      "english": "Yes, thank God, they're doing well. They ask about you; you should come visit them one day."
+    },
+    {
+      "turn": 7,
+      "speaker": "A",
+      "darija_ar": "الله يخليهم ليكم. حتى أنا خاصني نزوركم، غير نلقاو نهار مناسب.",
+      "darija_latin": "llah ykhellihom likom. 7tta ana khasni nzورkom, ghir nl9aw nhar monasib.",
+      "english": "May God keep them with you. I should visit too; we just need to find a suitable day."
+    },
+    {
+      "turn": 8,
+      "speaker": "B",
+      "darija_ar": "علاش ما نتلاقاوش هاد العشية؟ نخرجو نشربو قهوة ونهضرو على راحتنا.",
+      "darija_latin": "3lach ma ntla9awch had l3chiya? nkhrojo nchربو 9hwa w nhdro 3la ra7tna.",
+      "english": "Why don't we meet this afternoon? We can go for coffee and have a proper chat."
+    },
+    {
+      "turn": 9,
+      "speaker": "A",
+      "darija_ar": "فكرة زوينة! مع الخمسة ولا مع الستة؟",
+      "darija_latin": "fikra zwina! m3a lkhmsa wla m3a s-setta?",
+      "english": "Great idea! At five or six?"
+    },
+    {
+      "turn": 10,
+      "speaker": "B",
+      "darija_ar": "الستة حسن ليا، خاصني نسالي واحد الخدمة قبل.",
+      "darija_latin": "s-setta 7sen lia, khasni nsali wa7ed lkhedma 9bel.",
+      "english": "Six is better for me; I need to finish some work first."
+    },
+    {
+      "turn": 11,
+      "speaker": "A",
+      "darija_ar": "واخا، متافقين. فين بغيتي نتلاقاو؟",
+      "darija_latin": "wakha, mtafe9in. fin bghiti ntla9aw?",
+      "english": "Okay, agreed. Where would you like to meet?"
+    },
+    {
+      "turn": 12,
+      "speaker": "B",
+      "darija_ar": "شنو رأيك فداك القهوة اللي حد جامع الفنا؟ الجو فيها هادئ شوية.",
+      "darija_latin": "chno rayek f dak l9ahwa lli 7da Jame3 Lfna? ljaw fiha hadi chwya.",
+      "english": "What do you think about that café near Jemaa el-Fna? It's fairly quiet there."
+    },
+    {
+      "turn": 13,
+      "speaker": "A",
+      "darija_ar": "مزيانة، ولكن واش ما كتكونش عامرة فهاد الوقت؟",
+      "darija_latin": "mzyana, walakin wach ma katkounch 3amra f had lwe9t?",
+      "english": "Sounds good, but doesn't it get crowded around that time?"
+    },
+    {
+      "turn": 14,
+      "speaker": "B",
+      "darija_ar": "ممكن، إلا لقيناها عامرة نمشيو لشي بلاصة أخرى قريبة. ماشي مشكل.",
+      "darija_latin": "momkin, ila l9inaha 3amra nmchiw l chi blasa khra 9riba. machi mochkil.",
+      "english": "Maybe. If it's crowded, we'll go somewhere else nearby. No problem."
+    },
+    {
+      "turn": 15,
+      "speaker": "A",
+      "darija_ar": "صافي. أنا غادي نجي فالطوبيس، إلا تأخرت شوية نعيط ليك.",
+      "darija_latin": "safi. ana ghadi nji f t-tobis, ila t2akhرت chwya n3ayet lik.",
+      "english": "Perfect. I'll come by bus; if I'm a little late, I'll call you."
+    },
+    {
+      "turn": 16,
+      "speaker": "B",
+      "darija_ar": "ما تستعجلش، غير خبرني ملي تكون قريب.",
+      "darija_latin": "ma تست3jelch, ghir khberni mlli tkoun 9rib.",
+      "english": "Don't rush; just let me know when you're nearby."
+    },
+    {
+      "turn": 17,
+      "speaker": "A",
+      "darija_ar": "بالمناسبة، كيف دايرة مع تعلم الإنجليزية؟ باقي كتقراي؟",
+      "darija_latin": "b lmonasaba, kif dayra m3a t3ellem l-inglizya? baqi kat9ray?",
+      "english": "By the way, how is your English learning going? Are you still studying?"
+    },
+    {
+      "turn": 18,
+      "speaker": "B",
+      "darija_ar": "إيه، كنقرا شوية كل نهار. كنحاول نسمع ونعاود الجمل باش يتحسن النطق ديالي.",
+      "darija_latin": "iyeh, kan9ra chwya kol nhar. kan7awel nsme3 w n3awed ljomal bach yt7ssen nnoT9 dyali.",
+      "english": "Yes, I study a little every day. I try to listen and repeat sentences to improve my pronunciation."
+    },
+    {
+      "turn": 19,
+      "speaker": "A",
+      "darija_ar": "هادي طريقة زوينة. وحتى أنا بغيت نحسن الدارجة ديالي فالكتابة، ماشي غير فالهضرة.",
+      "darija_latin": "hadi tari9a zwina. w 7tta ana bghit n7ssen ddarija dyali f lktaba, machi ghir f lhedra.",
+      "english": "That's a good method. I also want to improve my Darija writing, not just speaking."
+    },
+    {
+      "turn": 20,
+      "speaker": "B",
+      "darija_ar": "خاصك تكتب كل نهار شي جمل من حياتك اليومية. هكا غادي تتعلم الكلمات فالسياق.",
+      "darija_latin": "khassek tkteb kol nhar chi jomal men 7yatek lyawmia. haka ghadi tte3ellem lklimat f ssiya9.",
+      "english": "You should write a few sentences about your daily life every day. That way you'll learn words in context."
+    },
+    {
+      "turn": 21,
+      "speaker": "A",
+      "darija_ar": "عندك الحق. واش تقدري تصححي ليا إلا غلطت؟",
+      "darija_latin": "3endek l7e9. wach t9dri ts7e7i lia ila ghalt?",
+      "english": "You're right. Could you correct me when I make a mistake?"
+    },
+    {
+      "turn": 22,
+      "speaker": "B",
+      "darija_ar": "طبعا، وبكل فرح. غير ما تحشمش من الغلط، راه عادي فالتعلم.",
+      "darija_latin": "Tab3an, w b kol fera7. ghir ma t7chemch men lghalat, rah 3adi f tta3allom.",
+      "english": "Of course, gladly. Don't be embarrassed about mistakes; they're a normal part of learning."
+    },
+    {
+      "turn": 23,
+      "speaker": "A",
+      "darija_ar": "شكرا بزاف. بصراحة الهضرة معاك كتخليني نرتاح.",
+      "darija_latin": "chokran bzzaf. b sse77a lhedra m3ak katkhllini nrta7.",
+      "english": "Thanks a lot. Honestly, talking with you helps me relax."
+    },
+    {
+      "turn": 24,
+      "speaker": "B",
+      "darija_ar": "حتى أنا. زوين الواحد يلقى شي حد يقدر يهضر معاه بلا تكلف.",
+      "darija_latin": "7tta ana. zwin lwa7ed yl9a chi 7ed y9der yهدَر m3ah bla تكلف.",
+      "english": "Me too. It's nice to have someone you can talk to naturally, without pretending."
+    },
+    {
+      "turn": 25,
+      "speaker": "A",
+      "darija_ar": "هههه، غير ما تبدايش تضحكي على الأخطاء ديالي!",
+      "darija_latin": "haha, ghir ma tbdaych tde7ki 3la lakhTa2 dyali!",
+      "english": "Haha, just don't start laughing at my mistakes!"
+    },
+    {
+      "turn": 26,
+      "speaker": "B",
+      "darija_ar": "هههه، ما نقدرش نوعدك! غير كنضحك معاك، ماشي عليك.",
+      "darija_latin": "haha, ma n9derch nw3dek! ghir kand7ek m3ak, machi 3lik.",
+      "english": "Haha, I can't promise that! I'm laughing with you, not at you."
+    },
+    {
+      "turn": 27,
+      "speaker": "A",
+      "darija_ar": "واخا، هادي مقبولة. يلاه نخليك تكملي خدمتك، نشوفك مع الستة.",
+      "darija_latin": "wakha, hadi ma9boula. yallah nkhllik tkemmli khedmtek, nchofek m3a s-setta.",
+      "english": "Alright, that's acceptable. I'll let you finish your work; see you at six."
+    },
+    {
+      "turn": 28,
+      "speaker": "B",
+      "darija_ar": "متافقين. ورد بالك فالطريق، وما تنساش تعيط ليا ملي توصل.",
+      "darija_latin": "mtafe9in. red balek f tri9, w ma tnsach t3ayet lia mlli twsel.",
+      "english": "Agreed. Take care on the way, and don't forget to call me when you arrive."
+    },
+    {
+      "turn": 29,
+      "speaker": "A",
+      "darija_ar": "إن شاء الله. حتى من بعد، وبالسلامة.",
+      "darija_latin": "inchallah. 7tta men b3d, w b s-slama.",
+      "english": "God willing. Talk later, goodbye."
+    },
+    {
+      "turn": 30,
+      "speaker": "B",
+      "darija_ar": "بالسلامة آ ياسين، ونهارك مبروك!",
+      "darija_latin": "b s-slama a Yassine, w nharek mebrouk!",
+      "english": "Goodbye, Yassine, and have a lovely day!"
+    }
+  ],
+  "source_type": "synthetic_ai_generated",
+  "verified_by_native_speaker": false,
+  "quality_note": "Synthetic teaching example. Have Moroccan Darija speakers review spelling, gender agreement, idiomatic phrasing, and transliteration before treating it as verified or gold-standard data."
+}
